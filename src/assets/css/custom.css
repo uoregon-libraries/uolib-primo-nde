@@ -5,18 +5,20 @@ header.top-bar {
     background-color: #104735 !important;
 
     a,
-    .mat-mdc-button:not(:disabled) {
+    .mat-mdc-button:not(:disabled),
+    .mat-icon svg path {
         color: hsla(0, 0%, 100%, .85) !important;
+        fill: hsla(0, 0%, 100%, .85);
     }
 
     .mat-mdc-button:not(:disabled):hover {
         background-color: #fff;
-        color: #104735;
+        color: #104735 !important;
         border-radius: none;
-    }
 
-    .mat-icon svg g path {
-        fill: hsla(0, 0%, 100%, .85) !important;
+        .mat-icon svg path {
+            fill: #104735;
+        }
     }
 
     nde-logo {
