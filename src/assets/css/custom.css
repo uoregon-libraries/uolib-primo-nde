@@ -307,8 +307,10 @@ footer {
 /* Search Results */
 a,
 .mat-mdc-select,
-.search-container .mdc-button__label,
-.search-container .mat-mdc-button .mat-icon svg path {
+.search-result-content .mdc-button__label,
+.search-bar-container .advanced-search-button,
+.search-result-content .mat-mdc-button .mat-icon svg path,
+.search-bar-container .advanced-search-button .mat-icon svg path{
     color: #104735 !important;
     fill: #104735 !important;
 }
