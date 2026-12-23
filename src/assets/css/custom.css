@@ -303,3 +303,29 @@ footer {
 .about {
     display: none;
 }
+
+/* Search Results */
+a,
+.mat-mdc-select,
+.search-container .mdc-button__label,
+.search-container .mat-mdc-button .mat-icon svg path {
+    color: #104735 !important;
+    fill: #104735 !important;
+}
+
+.available-at-button > .mdc-button__label {
+    color:  #007030 !important;
+    text-decoration: underline;
+}
+.available-at-button > .mdc-button__label:hover {
+    text-decoration: none !important;
+    background-color: rgba(76,180,69,.1);
+    box-shadow: inset 0 -1px 0 0 rgba(40,145,34,.5);
+}
+
+.quicklink-button {
+    border: 1px solid #007030 !important;
+    span {
+        color: #007030 !important;
+    }
+}
